@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Static page: no inline code, nothing loaded from other sites. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Orbit: private location sharing for Android, by Klyra</title>
+  <meta name="description" content="Orbit lets you share your location with the people you choose, once or live, with speed, altitude and battery. Every point is end-to-end encrypted on your phone. Works without Google services.">
+  <meta name="theme-color" content="#FBFAFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#13101F" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Orbit, private location sharing">
+  <meta property="og:description" content="Share where you are with the people you choose. End-to-end encrypted, no Google services needed.">
+  <meta property="og:image" content="https://orbit.klyra.cc/landing/icon-512.png">
+  <link rel="icon" type="image/png" href="/landing/favicon.png">
+  <link rel="apple-touch-icon" href="/landing/icon-192.png">
+  <link rel="preload" href="/landing/Nunito.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/landing/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="/" aria-label="Orbit home">
+    <span class="logo" aria-hidden="true"><i class="c-lilac"></i><i class="c-sky"></i><i class="c-mint"></i><i class="c-lemon"></i></span>
+    Orbit
+  </a>
+  <nav class="auth" aria-label="Download">
+    <a class="btn primary" href="/android/">Download for Android</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <p class="pill">A Klyra app · for Android</p>
+    <h1>Share where you are. <span class="hl">Only with them.</span></h1>
+    <p class="lead">Orbit shows the people you choose where you are, once or live, and shows you where they are when they share back. Every point is encrypted on your phone before it leaves, so only they can read it. Not us, not the server.</p>
+    <div class="cta">
+      <a class="btn primary big" href="/android/">Download for Android</a>
+      <a class="btn ghost big" href="#features">See what is inside</a>
+    </div>
+    <p class="small">Free · Android 8 or newer · No Google services needed · Updates arrive inside the app.</p>
+  </section>
+
+  <section class="features" id="features" aria-labelledby="f-title">
+    <h2 id="f-title">What Orbit does</h2>
+    <div class="grid">
+      <article class="card c-tint-lilac">
+        <span class="tile c-lilac" aria-hidden="true"></span>
+        <h3>Live or once</h3>
+        <p>Send your location once, or share live for an hour, eight hours, until you stop, or always. Stop for one person or pause everyone with a tap. A notification shows while you share.</p>
+      </article>
+      <article class="card c-tint-sky">
+        <span class="tile c-sky" aria-hidden="true"></span>
+        <h3>More than a dot</h3>
+        <p>See their speed, direction, altitude, how accurate the fix is, their battery and when it was last updated, plus their recent track. Tap Navigate to open your maps app.</p>
+      </article>
+      <article class="card c-tint-mint">
+        <span class="tile c-mint" aria-hidden="true"></span>
+        <h3>Your trips</h3>
+        <p>Record a walk, a ride or a drive and get its route, distance, time, average and top speed, and how much you climbed, with elevation and speed charts.</p>
+      </article>
+      <article class="card c-tint-lemon">
+        <span class="tile c-lemon" aria-hidden="true"></span>
+        <h3>Add people in person</h3>
+        <p>No search, no phone-number matching. You connect with a one-time QR code or link, then compare a short safety code so you know it is really them.</p>
+      </article>
+      <article class="card c-tint-peach">
+        <span class="tile c-sky" aria-hidden="true"></span>
+        <h3>Keeps going in the background</h3>
+        <p>Live sharing keeps running when Orbit is closed, with battery saver, balanced and real-time modes. You can see and revoke which phones share for you.</p>
+      </article>
+      <article class="card c-tint-lilac">
+        <span class="tile c-mint" aria-hidden="true"></span>
+        <h3>No Google needed</h3>
+        <p>Orbit uses Android's own location, so it works on phones without Google services. The map is OpenStreetMap.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="privacy c-tint-lilac" aria-labelledby="p-title">
+    <h2 id="p-title">Private by design</h2>
+    <ul>
+      <li><b>End-to-end encrypted.</b> Your location is sealed on your phone for the people you share with. The server stores only scrambled data it cannot read.</li>
+      <li><b>As little as possible on the server.</b> It sees random ids and when something was sent, padded to fixed sizes. Not who you share with, not where you are.</li>
+      <li><b>You decide, person by person.</b> Each share has its own key. Stop sharing and that key stops working at once.</li>
+      <li><b>Try it as a guest.</b> The map and your trips work without an account. Sharing with people needs a Klyra account, the same one you use in every Klyra app.</li>
+      <li><b>One recovery key.</b> You get it when you create an account. Keep it safe: without your password or that key, nobody can restore your account, not even us.</li>
+    </ul>
+  </section>
+
+  <section class="get" aria-labelledby="g-title">
+    <h2 id="g-title">Get Orbit</h2>
+    <div class="grid two">
+      <article class="card">
+        <h3>Download for Android</h3>
+        <p>Needs Android 8 or newer. You download the app from this site and install it yourself; the next page shows how. Updates arrive inside the app.</p>
+        <a class="btn primary" href="/android/">Download for Android</a>
+      </article>
+      <article class="card">
+        <h3>Location in the background</h3>
+        <p>To share while Orbit is closed, it asks for location "all the time" and to run without battery limits. You can say no: sharing then works while the app is open.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Orbit is made by <b>Klyra</b>.</p>
+  <p class="small">Help with Orbit: <a href="mailto:support@klyra.cc">support@klyra.cc</a> · Everything else: <a href="mailto:contact@klyra.cc">contact@klyra.cc</a></p>
+  <p class="small">Map data © OpenStreetMap contributors. Font: Nunito, SIL Open Font License.</p>
+</footer>
+</body>
+</html>
