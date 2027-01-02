@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Fallback for an orbit.klyra.cc App Link (ADR 0014) when Orbit is not
+       installed. As the landing page, plus one script from this site
+       (/landing/link.js) for the OpenStreetMap link; no inline code. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>A place · Orbit</title>
+  <meta name="theme-color" content="#FBFAFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#13101F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" href="/landing/favicon.png">
+  <link rel="apple-touch-icon" href="/landing/icon-192.png">
+  <link rel="preload" href="/landing/Nunito.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/landing/style.css">
+</head>
+<body data-link="at">
+<main class="lost">
+  <div class="tiles" aria-hidden="true"><span class="c-lilac"></span><span class="c-sky"></span><span class="c-mint"></span></div>
+  <h1>This link opens a place in the Orbit app.</h1>
+  <p class="lead">Install Orbit on your Android phone, then open the link again. It opens straight in the app.</p>
+  <div class="cta">
+    <a class="btn primary big" href="/android/">Get Orbit for Android</a>
+    <a class="btn ghost big" href="/">What is Orbit?</a>
+  </div>
+  <p id="osm-row" hidden><a class="btn ghost big" id="osm" href="https://www.openstreetmap.org/" rel="noopener noreferrer">Open in OpenStreetMap</a></p>
+  <p class="small">Already have Orbit? Update it from the app or from the download page.</p>
+</main>
+<script src="/landing/link.js"></script>
+</body>
+</html>
